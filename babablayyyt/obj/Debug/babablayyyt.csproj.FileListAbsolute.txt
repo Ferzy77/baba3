@@ -1,0 +1,15 @@
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\bin\Debug\babablayyyt.exe.config
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\bin\Debug\babablayyyt.exe
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\bin\Debug\babablayyyt.pdb
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\babablayyyt.csproj.AssemblyReference.cache
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\MainWindow.g.cs
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\App.g.cs
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\babablayyyt_MarkupCompile.cache
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\babablayyyt_MarkupCompile.lref
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\MainWindow.baml
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\babablayyyt.g.resources
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\babablayyyt.Properties.Resources.resources
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\babablayyyt.csproj.GenerateResource.cache
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\babablayyyt.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\babablayyyt.exe
+C:\Users\admin\source\repos\babablyat_MVP\babablayyyt\obj\Debug\babablayyyt.pdb
