@@ -6,7 +6,20 @@
         xmlns:local="clr-namespace:babablayyyt"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        
+    <Grid x:Name="G1">
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Button x:Name="Banketa" Content="Сохранить" HorizontalAlignment="Left" Height="24" Margin="458,0,0,133" VerticalAlignment="Bottom" Width="70" Click="Banketa_Click"/>
+        <Button x:Name="Bdalee" Content="Button" Visibility="Collapsed"/>
+
+        <TextBox x:Name="TBname2" TextWrapping="Wrap" Text="Фамилия" Margin="324,0,356,245" Height="20" VerticalAlignment="Bottom"/>
+        <TextBox TextWrapping="Wrap" Text="Заполните анкету " Margin="324,41,356,375" VerticalAlignment="Bottom" Height="18"/>
+        <TextBox x:Name="TBname" TextWrapping="Wrap" Text="Имя" Margin="324,0,356,270" VerticalAlignment="Bottom" Height="18"/>
+        <TextBox x:Name="TBage" TextWrapping="Wrap" Margin="324,0,356,222" Text="Ваш возраст" VerticalAlignment="Bottom" Height="18"/>
+        <TextBox x:Name="TBhobby" TextWrapping="Wrap" Text="Ваш хобби" Margin="324,0,356,199" VerticalAlignment="Bottom" Height="18"/>
+
     </Grid>
 </Window>
+

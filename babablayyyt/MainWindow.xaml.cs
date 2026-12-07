@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -67,6 +68,36 @@ namespace babablayyyt
                     "Интересы: " + p.Interests
                 );
             }
+        }
+
+        private void Banketa_Click(object sender, RoutedEventArgs e)
+        {
+
+            string name = Convert.ToString(TBname.Text);
+            string name2 = Convert.ToString(TBname2.Text);
+            string age = Convert.ToString(TBage.Text);
+            string hobby = Convert.ToString(TBhobby.Text);
+            using (StreamWriter sw = new StreamWriter(@"C:\Users\User\Desktop\Ankety\Ankety.txt"))
+            {
+                sw.WriteLine(name);
+                sw.WriteLine(name2);
+                sw.WriteLine(age);
+                sw.WriteLine(hobby);
+
+
+            }
+            FileInfo fi1 = new FileInfo(@"C:\Users\User\Desktop\Ankety\Ankety.txt");
+            fi1.MoveTo(@"C:\Users\User\Desktop\Ankety\" + name + ".txt");
+
+            Bdalee.Visibility = Visibility.Visible;
+            Bdalee.Content = "Далее";
+            Bdalee.HorizontalAlignment = HorizontalAlignment.Left;
+            Bdalee.Width = 70;
+            Bdalee.Height = 24;
+            Bdalee.VerticalAlignment = VerticalAlignment.Top;
+            Bdalee.Margin = new Thickness(458, 0, 0, 133);
+
+
         }
     }
 }
