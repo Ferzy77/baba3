@@ -19,6 +19,13 @@
         <TextBox x:Name="TBname" TextWrapping="Wrap" Text="Имя" Margin="324,0,356,270" VerticalAlignment="Bottom" Height="18"/>
         <TextBox x:Name="TBage" TextWrapping="Wrap" Margin="324,0,356,222" Text="Ваш возраст" VerticalAlignment="Bottom" Height="18"/>
         <TextBox x:Name="TBhobby" TextWrapping="Wrap" Text="Ваш хобби" Margin="324,0,356,199" VerticalAlignment="Bottom" Height="18"/>
+        <Label Content="Выберите цель общения " Margin="563,102,86,307"/>
+        <Label Content="Язык" HorizontalAlignment="Left" Height="33" Margin="514,146,0,0" VerticalAlignment="Top" Width="47"/>
+        <CheckBox x:Name="ayz" Content="" Margin="561,155,222,255" HorizontalAlignment="Left" VerticalAlignment="Top" Width="19" Height="18"/>
+        <Label Content="Культура" HorizontalAlignment="Left" Height="28" Margin="514,184,0,0" VerticalAlignment="Top" Width="64"/>
+        <Label Content="Найти друга" HorizontalAlignment="Left" Height="27" Margin="514,217,0,0" VerticalAlignment="Top" Width="78"/>
+        <CheckBox x:Name="kyltyra" Content="" HorizontalAlignment="Left" Height="18" Margin="583,191,0,0" VerticalAlignment="Top" Width="19"/>
+        <CheckBox x:Name="dryg" Content="" HorizontalAlignment="Left" Height="18" Margin="600,226,0,0" VerticalAlignment="Top" Width="19"/>
 
     </Grid>
 </Window>

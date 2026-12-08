@@ -77,17 +77,25 @@ namespace babablayyyt
             string name2 = Convert.ToString(TBname2.Text);
             string age = Convert.ToString(TBage.Text);
             string hobby = Convert.ToString(TBhobby.Text);
-            using (StreamWriter sw = new StreamWriter(@"C:\Users\User\Desktop\Ankety\Ankety.txt"))
-            {
-                sw.WriteLine(name);
-                sw.WriteLine(name2);
-                sw.WriteLine(age);
-                sw.WriteLine(hobby);
+            string per = "";
+            if (ayz.IsChecked == true)
+            { per = "ayz"; }
+            if (dryg.IsChecked == true)
+            { per = "dryg"; }
+            if (kyltyra.IsChecked == true)
+            { per = "kyltyra"; }
 
 
-            }
-            FileInfo fi1 = new FileInfo(@"C:\Users\User\Desktop\Ankety\Ankety.txt");
-            fi1.MoveTo(@"C:\Users\User\Desktop\Ankety\" + name + ".txt");
+            using (StreamWriter sw = new StreamWriter(@"C:\Users\User\Desktop\" + per + "\\" + name + ".txt"))
+                {
+                    sw.WriteLine(name);
+                    sw.WriteLine(name2);
+                    sw.WriteLine(age);
+                    sw.WriteLine(hobby);
+
+
+                }
+
 
             Bdalee.Visibility = Visibility.Visible;
             Bdalee.Content = "Далее";
@@ -99,5 +107,7 @@ namespace babablayyyt
 
 
         }
+
+    
     }
 }
