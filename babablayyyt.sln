@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 16
 VisualStudioVersion = 16.0.37903.5
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "babablayyyt", "babablayyyt\babablayyyt.csproj", "{BCF131D2-8049-423E-9529-8DE8E79D645D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "babaetolera", "babablayyyt\babaetolera.csproj", "{BCF131D2-8049-423E-9529-8DE8E79D645D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

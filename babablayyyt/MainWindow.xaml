@@ -11,21 +11,35 @@
             <RowDefinition/>
         </Grid.RowDefinitions>
 
-        <Button x:Name="Banketa" Content="Сохранить" HorizontalAlignment="Left" Height="24" Margin="458,0,0,133" VerticalAlignment="Bottom" Width="70" Click="Banketa_Click"/>
+        <Button x:Name="Banketa" Content="Сохранить" HorizontalAlignment="Left" Height="24" Margin="459,0,0,87" VerticalAlignment="Bottom" Width="70" Click="Banketa_Click"/>
         <Button x:Name="Bdalee" Content="Button" Visibility="Collapsed"/>
 
         <TextBox x:Name="TBname2" TextWrapping="Wrap" Text="Фамилия" Margin="324,0,356,245" Height="20" VerticalAlignment="Bottom"/>
-        <TextBox TextWrapping="Wrap" Text="Заполните анкету " Margin="324,41,356,375" VerticalAlignment="Bottom" Height="18"/>
         <TextBox x:Name="TBname" TextWrapping="Wrap" Text="Имя" Margin="324,0,356,270" VerticalAlignment="Bottom" Height="18"/>
         <TextBox x:Name="TBage" TextWrapping="Wrap" Margin="324,0,356,222" Text="Ваш возраст" VerticalAlignment="Bottom" Height="18"/>
         <TextBox x:Name="TBhobby" TextWrapping="Wrap" Text="Ваш хобби" Margin="324,0,356,199" VerticalAlignment="Bottom" Height="18"/>
-        <Label Content="Выберите цель общения " Margin="563,102,86,307"/>
-        <Label Content="Язык" HorizontalAlignment="Left" Height="33" Margin="514,146,0,0" VerticalAlignment="Top" Width="47"/>
-        <CheckBox x:Name="ayz" Content="" Margin="561,155,222,255" HorizontalAlignment="Left" VerticalAlignment="Top" Width="19" Height="18"/>
-        <Label Content="Культура" HorizontalAlignment="Left" Height="28" Margin="514,184,0,0" VerticalAlignment="Top" Width="64"/>
-        <Label Content="Найти друга" HorizontalAlignment="Left" Height="27" Margin="514,217,0,0" VerticalAlignment="Top" Width="78"/>
-        <CheckBox x:Name="kyltyra" Content="" HorizontalAlignment="Left" Height="18" Margin="583,191,0,0" VerticalAlignment="Top" Width="19"/>
-        <CheckBox x:Name="dryg" Content="" HorizontalAlignment="Left" Height="18" Margin="600,226,0,0" VerticalAlignment="Top" Width="19"/>
+        <Label Content="Выберите цель общения" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="514,102,0,0"/>
+        <ComboBox x:Name="CBGoal" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="514,132,0,0" Width="175">
+            <ComboBoxItem Content="Дружба" Tag="dryg"/>
+            <ComboBoxItem Content="Изучение языка" Tag="ayz"/>
+            <ComboBoxItem Content="Изучение культуры" Tag="kyltyra"/>
+        </ComboBox>
+        <TextBox x:Name="TBlanguage" TextWrapping="Wrap" Text="Ваш язык" Margin="324,0,355.6,166" VerticalAlignment="Bottom" Height="19" RenderTransformOrigin="0.521,2.033"/>
+        <TextBox x:Name="TBdesiredlanguage" TextWrapping="Wrap" Text="Язык практики" Margin="324,0,355.6,139" VerticalAlignment="Bottom" Height="19" RenderTransformOrigin="0.521,2.033"/>
+        <Label Content="Выберите ваш пол" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="514,162,0,0" RenderTransformOrigin="0.374,1.836"/>
+        <ComboBox x:Name="CBpol" HorizontalAlignment="Left" Margin="514,193,0,0" VerticalAlignment="Top" Width="175" RenderTransformOrigin="-0.5,-1.319">
+            <ComboBoxItem Content="Мужской" Height="30" Width="175"/>
+            <ComboBoxItem Content="Женский" Height="30" Width="175"/>
+        </ComboBox>
+        <Label Content="Предпочитаемый пол собеседника" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="514,221,0,0" RenderTransformOrigin="0.374,1.836"/>
+        <ComboBox x:Name="CBpolP" HorizontalAlignment="Left" Margin="514,258,0,0" VerticalAlignment="Top" Width="175" RenderTransformOrigin="-0.5,-1.319">
+            <ComboBoxItem Content="Мужской" Height="30" Width="175"/>
+            <ComboBoxItem Content="Женский" Height="30" Width="175"/>
+            <ComboBoxItem Content="Неважно" Height="30" Width="175"/>
+        </ComboBox>
+
+
+
 
     </Grid>
 </Window>

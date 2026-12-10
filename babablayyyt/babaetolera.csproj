@@ -63,6 +63,9 @@
       <DependentUpon>App.xaml</DependentUpon>
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="ModerationService.cs" />
+    <Compile Include="MatchResult.cs" />
+    <Compile Include="MatchingService.cs" />
     <Compile Include="studentmatching.cs" />
     <Compile Include="MainWindow.xaml.cs">
       <DependentUpon>MainWindow.xaml</DependentUpon>
