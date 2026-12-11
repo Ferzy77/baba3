@@ -195,16 +195,22 @@ namespace babablayyyt
 
             ModerationService moderation = new ModerationService();
 
+
             newStudent.IsApproved = moderation.CheckProfile(newStudent);
 
-           /* if (newStudent.IsApproved == true)
-            {
-                MessageBox.Show("Анкета одобрена!");
-            }
-            else
-            {
-                MessageBox.Show("Анкета отклонена!");
-            }*/
+         
+           // StudentStorage storage = new StudentStorage();
+            //List<studentmatching> allStudents = storage.LoadStudents(); ПРОВЕРКА КОЛИЧЕСТВА АНКЕТ В ФАЙЛАХ
+           // MessageBox.Show (allStudents.Count.ToString());
+
+            /* if (newStudent.IsApproved == true)
+             {
+                 MessageBox.Show("Анкета одобрена!");
+             }
+             else
+             {
+                 MessageBox.Show("Анкета отклонена!");
+             }*/
 
 
         }
